@@ -1,23 +1,14 @@
 {
-  "name": "vibesync-",
+  "name": "find-your-vibe",
   "version": "1.0.0",
-  "description": "Una app web que transforma la estética visual en música. Selecciona una \"vibe\", escucha canciones adaptadas a ese mood y guárdalas directamente en tu Spotify.",
-  "main": "index.js",
+  "description": "Recomienda canciones a partir de fotos y palabras clave, y crea playlists en Spotify",
+  "type": "module",
+  "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/gabyscarpio-sketch/VibeSync-.git"
-  },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/gabyscarpio-sketch/VibeSync-/issues"
-  },
-  "homepage": "https://github.com/gabyscarpio-sketch/VibeSync-#readme",
   "dependencies": {
     "cookie-session": "^2.1.1",
     "dotenv": "^18.0.10",
