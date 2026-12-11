@@ -113,7 +113,7 @@ Solo necesitas esto si quieres usar la integración real. Sin ella, la app puede
 
 ### Limitaciones de Spotify en modo desarrollo
 
-Spotify aplica restricciones a las apps nuevas en modo desarrollo: la cuenta que crea la app necesita Premium, el número de usuarios autorizados es muy reducido (hasta cinco) y la búsqueda devuelve pocos resultados por petición. Además, Spotify retiró su endpoint de recomendaciones, por eso VibeSync no depende de él: traduce cada vibe a artistas y géneros y usa la búsqueda. Por estas razones, este proyecto está pensado como demostración y no como servicio público. Revisa la [documentación oficial](https://developer.spotify.com/documentation/web-api) por si las condiciones han cambiado.
+Spotify aplica restricciones a las apps nuevas en modo desarrollo: la cuenta que crea la app necesita Premium, el número de usuarios autorizados es muy reducido (hasta cinco) y la búsqueda devuelve pocos resultados por petición. Además, Spotify retiró su endpoint de recomendaciones, por eso VibeSync no depende de él: traduce cada vibe a artistas y géneros y usa la búsqueda. Por estas razones, este proyecto está pensado como demostración y no como servicio público.
 
 ## Estructura del proyecto
 
