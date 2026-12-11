@@ -156,7 +156,4 @@ Las fotos de las vibes provienen de sitios con licencia libre. Créditos:
 - *Noche en la ciudad*: foto de NOMBRE en Unsplash/Pexels/Pixabay (enlace)
 - *Playa al atardecer*: foto de NOMBRE en Unsplash/Pexels/Pixabay (enlace)
 
-## Seguridad
 
-- Nunca subas el archivo `.env` a GitHub. Ya está incluido en `.gitignore`.
-- Si expones por error tu `SPOTIFY_CLIENT_SECRET`, regénralo de inmediato en el Dashboard de Spotify.
