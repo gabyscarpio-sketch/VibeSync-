@@ -12,3 +12,26 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+async function cargarVibes() {
+  const respuesta = await fetch("/api/vibes");
+  const vibes = await respuesta.json();
+  const galeria = document.getElementById("galeria");
+
+  vibes.forEach((vibe) => {
+    const tarjeta = document.createElement("figure");
+    tarjeta.className = "vibe-card";
+
+    const img = document.createElement("img");
+    img.src = vibe.image;
+    img.alt = vibe.label;
+
+    const nombre = document.createElement("figcaption");
+    nombre.textContent = vibe.label;
+
+    tarjeta.append(img, nombre);
+    galeria.append(tarjeta);
+  });
+}
+
+cargarVibes();
